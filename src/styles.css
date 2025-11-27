@@ -1,0 +1,36 @@
+:root{
+  --bg:#0f1720;
+  --card:#0b1220;
+  --muted:#9aa7b2;
+  --accent:#22caec;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,system-ui,Roboto,"Helvetica Neue",Arial;margin:0;background:linear-gradient(180deg,#071022,#061226);color:#e6eef6}
+.app-container{max-width:1200px;margin:28px auto;padding:18px}
+.app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.app-header h1{margin:0;font-size:20px}
+.search input{background:var(--glass);border:1px solid rgba(255,255,255,0.06);padding:8px 10px;border-radius:8px;color:var(--muted);width:340px}
+.layout{display:flex;gap:20px}
+.list{flex:0 0 420px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.details{flex:1;min-height:420px;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));}
+.coin-list{display:flex;flex-direction:column;gap:8px}
+.coin-card{display:flex;justify-content:space-between;padding:10px;border-radius:8px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));cursor:pointer;border:1px solid rgba(255,255,255,0.02)}
+.coin-card:hover{transform:translateY(-3px);transition:transform .12s}
+.coin-card .left{display:flex;gap:10px;align-items:center}
+.coin-card .meta{display:flex;flex-direction:column}
+.coin-card .rank{width:36px;height:36px;border-radius:6px;background:rgba(255,255,255,0.02);display:flex;align-items:center;justify-content:center;margin-right:6px;color:var(--muted);font-size:12px}
+.coin-card .name{font-weight:600}
+.coin-card .symbol{font-size:12px;color:var(--muted)}
+.coin-card .price{font-weight:700}
+.coin-card .chg.pos{color:#56d364}
+.coin-card .chg.neg{color:#ff8b8b}
+.app-footer{margin-top:18px;font-size:13px;color:var(--muted)}
+.empty{color:var(--muted)}
+.coin-details .details-header{display:flex;align-items:center;justify-content:space-between}
+.back{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:6px 8px;border-radius:8px;cursor:pointer}
+.title{display:flex;gap:10px;align-items:center}
+.price-rows{display:flex;gap:22px;margin-top:12px;color:var(--muted)}
+.chart{height:320px;margin-top:8px}
+.desc{margin-top:14px;color:var(--muted)}
+.error{color:#ffb3b3;background:rgba(255,0,0,0.03);padding:8px;border-radius:8px}
